@@ -1,0 +1,3 @@
+src/lib/set.lo: \
+  /Users/davidkakis/Dev/setup-test/xdebug-3.4.7/src/lib/set.c \
+  /Users/davidkakis/Dev/setup-test/xdebug-3.4.7/src/lib/set.h

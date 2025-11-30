@@ -1,0 +1,4 @@
+src/lib/hash.lo: \
+  /Users/davidkakis/Dev/setup-test/xdebug-3.4.7/src/lib/hash.c \
+  /Users/davidkakis/Dev/setup-test/xdebug-3.4.7/src/lib/hash.h \
+  /Users/davidkakis/Dev/setup-test/xdebug-3.4.7/src/lib/llist.h

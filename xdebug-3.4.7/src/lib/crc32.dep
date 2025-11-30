@@ -1,0 +1,2 @@
+src/lib/crc32.lo: \
+  /Users/davidkakis/Dev/setup-test/xdebug-3.4.7/src/lib/crc32.c
